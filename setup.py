@@ -19,8 +19,8 @@ setup(
     ),
 
     install_requires=[
-        'numpy>=2.0,<2.4',
-        'scipy>=1.15,<1.16',
+        'numpy>=2.0',
+        'scipy>=1.15',
         'matplotlib',
         'h5py',
         'healpy',
