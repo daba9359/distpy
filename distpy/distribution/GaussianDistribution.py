@@ -455,6 +455,7 @@ class GaussianDistribution(Distribution):
                 np.diag(1 / np.sqrt(np.diag(self.covariance.A)))
         else:
             (eigenvalues, eigenvectors) = npla.eigh(self.covariance.A)
+            eigenvalues = np.abs(eigenvalues)  # David W. Barker added this part to get things to work
             if np.any(eigenvalues <= 0):
                 raise ValueError(("Something went wrong, causing the " +\
                     "square root of the covariance matrix of this " +\

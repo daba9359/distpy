@@ -1,5 +1,7 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: distpy
 Version: 0.1
 Summary: Distributions in Python
 License-File: LICENSE
+Dynamic: license-file
+Dynamic: summary
