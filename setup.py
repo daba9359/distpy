@@ -13,8 +13,18 @@ setup(
     name='distpy',
     version='0.1',
     description='Distributions in Python',
+
     packages=find_packages(
         include=['distpy', 'distpy.*']
     ),
+
+    install_requires=[
+        'numpy>=2.0,<2.4',
+        'scipy>=1.15,<1.16',
+        'matplotlib',
+        'h5py',
+        'healpy',
+        'multiprocess',
+    ],
 )
 
