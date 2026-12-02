@@ -6,13 +6,15 @@ Date: 12 Aug 2017
 
 Description: Installs distpy.
 """
-try:
-    from setuptools import setup
-except ImportError:
-    from distutils.core import setup
-    
-packages = ['distpy.{!s}'.format(submodule)\
-    for submodule in ['util', 'transform', 'distribution', 'jumping']]
-setup(name='distpy', version='0.1', description='Distributions in Python',\
-    packages=packages)
+
+from setuptools import setup, find_packages
+
+setup(
+    name='distpy',
+    version='0.1',
+    description='Distributions in Python',
+    packages=find_packages(
+        include=['distpy', 'distpy.*']
+    ),
+)
 
